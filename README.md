@@ -1,6 +1,6 @@
  AWS VPC Infrastructure using Terraform
 
-Overview
+Overview: -
 This project uses **Terraform** to provision a basic AWS networking infrastructure. It creates a custom VPC with public and database subnets across two Availability Zones, an Internet Gateway, route tables, route table associations, and a Security Group.
 
 Architecture
