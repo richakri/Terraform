@@ -17,15 +17,16 @@ The infrastructure includes:
 
 Project Structure
 
+```text
 terraform-vpc/
-│
-├── data.tf            Data source to fetch AWS Availability Zones
-├── main.tf            Main infrastructure resources
-├── provider.tf        AWS Provider configuration
-├── variables.tf       Input variables
-├── outputs.tf         Terraform outputs
-├── terraform.tfvars   (Optional) Variable values
-└── README.md
+├── data.tf             # Data source to fetch AWS Availability Zones
+├── main.tf             # Main infrastructure resources
+├── provider.tf         # AWS provider configuration
+├── variables.tf        # Input variables
+├── outputs.tf          # Terraform outputs
+├── terraform.tfvars    # Optional variable values
+└── README.md           # Project documentation
+```
 
 
 
